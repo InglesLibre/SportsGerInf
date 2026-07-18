@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AceLingua | B2 First - Sports: Speaking & Gerunds/Infinitives</title>
+<style>
+/* ===== AceLingua Color Palette ===== */
+:root {
+  --al-baltic-blue: #065e93;
+  --al-school-bus-yellow: #fdc20a;
+  --al-pure-red: #f70000;
+  --al-white: #ffffff;
+  --al-light-grey: #f0f2f5;
+  --al-warm-grey: #e8e0d5;
+  --al-cream: #fdfaf5;
+  --al-text-dark: #1a2a3a;
+  --al-text-medium: #4a5a6a;
+  --al-shadow: rgba(6, 94, 147, 0.15);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  background: var(--al-baltic-blue);
+  color: var(--al-text-dark);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.presentation-wrapper {
+  max-width: 1100px;
+  width: 100%;
+  background: var(--al-baltic-blue);
+  border-radius: 24px;
+  box-shadow: 0 8px 30px var(--al-shadow);
+  padding: 30px 35px;
+  position: relative;
+}
+
+#slides { position: relative; min-height: 400px; }
+
+.slide {
+  display: none;
+  animation: fadeIn 0.25s ease;
+  padding: 20px 30px;
+  background: var(--al-white);
+  border-radius: 16px;
+  color: var(--al-text-dark);
+}
+.slide.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Typography ===== */
+.slide h1 {
+  font-size: 2.4rem;
+  color: var(--al-baltic-blue);
+  margin-bottom: 8px;
+}
+.slide h2 {
+  font-size: 1.8rem;
+  color: var(--al-baltic-blue);
+  border-bottom: 3px solid var(--al-school-bus-yellow);
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+.slide h3 {
+  font-size: 1.4rem;
+  color: var(--al-baltic-blue);
+  border-bottom: 2px solid var(--al-school-bus-yellow);
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+.slide h4 {
+  font-size: 1.1rem;
+  color: var(--al-baltic-blue);
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+.slide p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: var(--al-text-dark);
+}
+.slide ul, .slide ol {
+  margin-left: 20px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: var(--al-text-dark);
+}
+.slide li { font-size: 0.95rem; margin-bottom: 2px; }
+.slide strong { color: var(--al-baltic-blue); }
+.slide em { color: var(--al-pure-red); font-style: italic; }
+
+.slide table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: var(--al-cream);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+.slide table th {
+  background: var(--al-baltic-blue);
+  color: var(--al-white);
+  padding: 8px 12px;
+  text-align: left;
+}
+.slide table td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--al-warm-grey);
+  color: var(--al-text-dark);
+}
+.slide table tr:last-child td { border-bottom: none; }
+
+/* ===== Images ===== */
+.slide img {
+  max-height: 220px;
+  width: auto;
+  margin: 10px auto;
+  border-radius: 12px;
+  border: 2px solid var(--al-school-bus-yellow);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: block;
+}
+
+/* ===== Cards & Boxes ===== */
+.text-card {
+  background: var(--al-cream);
+  padding: 14px 18px;
+  border-radius: 12px;
+  border-left: 4px solid var(--al-baltic-blue);
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  max-height: none;
+  overflow-y: visible;
+  color: var(--al-text-dark);
+}
+.text-card strong { color: var(--al-baltic-blue); }
+
+.tip-box {
+  background: var(--al-light-grey);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-size: 0.85rem;
+  color: var(--al-text-medium);
+  border-left: 3px solid var(--al-school-bus-yellow);
+}
+.tip-box strong { color: var(--al-baltic-blue); }
+
+.highlight-box {
+  background: #e6f0f5;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border-left: 4px solid var(--al-baltic-blue);
+  margin: 8px 0;
+}
+.highlight-box strong { color: var(--al-baltic-blue); }
+
+.speaking-box {
+  background: var(--al-light-grey);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+.speaking-box strong { color: var(--al-baltic-blue); }
+
+.teacher-notes {
+  background: var(--al-cream);
+  padding: 20px 24px;
+  border-radius: 16px;
+  border: 2px solid var(--al-school-bus-yellow);
+}
+.teacher-notes h3 { border-bottom: 3px solid var(--al-school-bus-yellow); padding-bottom: 6px; }
+.teacher-notes p, .teacher-notes li { color: var(--al-text-dark); }
+
+/* ===== Interactive Elements ===== */
+.interactive-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0;
+}
+.interactive-grid .item {
+  flex: 1 1 45%;
+  min-width: 180px;
+  background: var(--al-cream);
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--al-warm-grey);
+}
+.interactive-grid .item select {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 2px solid var(--al-warm-grey);
+  font-family: inherit;
+  font-size: 0.85rem;
+  background: var(--al-white);
+  margin-top: 4px;
+}
+.interactive-grid .item label {
+  font-size: 0.85rem;
+  color: var(--al-text-dark);
+  display: block;
+}
+
+.error-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0;
+}
+.error-grid .item {
+  flex: 1 1 100%;
+  background: var(--al-cream);
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--al-warm-grey);
+}
+.error-grid .item label {
+  font-size: 0.9rem;
+  color: var(--al-text-dark);
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.error-grid .item select {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 2px solid var(--al-warm-grey);
+  font-family: inherit;
+  font-size: 0.85rem;
+  background: var(--al-white);
+}
+.error-grid .item .original {
+  font-style: italic;
+  color: var(--al-text-medium);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.btn-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+.btn {
+  padding: 8px 24px;
+  border: none;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.15s ease;
+}
+.btn:active { transform: scale(0.96); }
+.btn-check {
+  background: var(--al-baltic-blue);
+  color: var(--al-white);
+}
+.btn-check:hover { background: #044d7a; }
+.btn-reset {
+  background: var(--al-pure-red);
+  color: var(--al-white);
+}
+.btn-reset:hover { background: #cc0000; }
+
+.feedback-text {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--al-text-dark);
+}
+.feedback-text .correct { color: var(--al-baltic-blue); font-weight: 600; }
+.feedback-text .incorrect { color: var(--al-pure-red); }
+
+/* ===== Navigation ===== */
+.slide-nav {
+  margin-top: 20px;
+  text-align: center;
+  padding-top: 14px;
+  border-top: 2px solid var(--al-warm-grey);
+}
+.btn-nav {
+  background: var(--al-baltic-blue);
+  color: var(--al-white);
+  border: none;
+  padding: 8px 24px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin: 0 8px;
+  font-family: inherit;
+}
+.btn-nav:hover { background: #044d7a; }
+
+/* ===== Single Photo ===== */
+.single-photo {
+  max-height: 220px;
+  width: auto;
+  margin: 10px auto;
+  border-radius: 12px;
+  border: 2px solid var(--al-school-bus-yellow);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: block;
+}
+
+/* ===== CC License ===== */
+.cc-license {
+  font-size: 0.8rem;
+  color: var(--al-text-medium);
+  text-align: center;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--al-warm-grey);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.cc-license a {
+  color: var(--al-baltic-blue);
+  text-decoration: none;
+}
+.cc-license a:hover { text-decoration: underline; }
+.cc-license img {
+  max-width: 2em;
+  max-height: 2em;
+  margin-left: 0.1em;
+  margin-right: 0.1em;
+  border: none;
+  display: inline;
+  vertical-align: middle;
+}
+
+/* ===== Small Text for Grammar Discovery ===== */
+.small-text {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.small-text p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 700px) {
+  .presentation-wrapper { padding: 16px; }
+  .slide { padding: 14px 18px; }
+  .slide h1 { font-size: 1.8rem; }
+  .slide h2 { font-size: 1.4rem; }
+  .slide p, .slide li { font-size: 0.9rem; }
+  .slide img { max-height: 140px; }
+  .single-photo { max-height: 160px; }
+  .interactive-grid .item { flex: 1 1 100%; }
+  .error-grid .item { flex: 1 1 100%; }
+  .btn-row { flex-direction: column; }
+  .btn { width: 100%; text-align: center; }
+  .cc-license { font-size: 0.7rem; }
+  .cc-license img { max-width: 1.6em; max-height: 1.6em; }
+}
+</style>
+</head>
+<body>
+
+<div class="presentation-wrapper">
+  <div id="slides">
+
+    <!-- ===== SLIDE 1: TITLE ===== -->
+    <section class="slide active">
+      <h1>B2 First Preparation</h1>
+      <h2 style="border-bottom: none; font-size: 1.6rem; color: var(--al-text-medium);">Speaking &amp; Grammar: Sports</h2>
+      <p style="font-size: 1.2rem; color: var(--al-text-medium);">Topic: Sports | Grammar: Gerunds &amp; Infinitives</p>
+      <p style="font-size: 1rem; color: var(--al-text-medium); margin-top: 8px;">Level: B2 | 2 hours</p>
+      <div class="cc-license" style="border-top-color: var(--al-warm-grey); margin-top: 20px; padding-top: 12px; border-top-width: 1px; border-top-style: solid;">
+        <a href="https://example.com">ESL Classroom resources</a> © 1999 by <a href="https://example.com">InglesLibrePe@gmail.com</a> is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>
+        <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="Creative Commons">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="Attribution">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="ShareAlike">
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 2: SPEAKING PART 1 - INTERVIEW ===== -->
+    <section class="slide">
+      <h2>Speaking Part 1: Interview</h2>
+      <p style="font-size: 0.95rem;">Work with a partner. Discuss the questions. Speak for <strong>20-30 seconds</strong> per answer.</p>
+      <ul style="list-style: none; padding: 0;">
+        <li style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid var(--al-baltic-blue);">1. When was the last time you <strong>played</strong> a sport?</li>
+        <li style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid var(--al-baltic-blue);">2. Do you prefer <strong>individual</strong> or <strong>team</strong> sports?</li>
+        <li style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid var(--al-baltic-blue);">3. What are the three most popular sports in your country? Why do you think they are popular?</li>
+        <li style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid var(--al-baltic-blue);">4. How important is <strong>music</strong> in your life?</li>
+        <li style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid var(--al-baltic-blue);">5. Do you like <strong>dancing</strong> to music?</li>
+        <li style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid var(--al-baltic-blue);">6. What is your least favourite type of music?</li>
+      </ul>
+      <div class="tip-box">
+        <p><strong>Tip:</strong> Extend your answers with reasons and examples. Use discourse markers: <em>"Well, I think..."</em>, <em>"Actually..."</em>, <em>"To be honest..."</em></p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 3: SPEAKING PART 2 - LONG TURN (PHOTO 1) ===== -->
+    <section class="slide">
+      <h2>Speaking Part 2: Long Turn</h2>
+      <img class="single-photo" src="https://raw.githubusercontent.com/InglesLibre/ImageRepo/main/Music1.png" alt="Person listening to music on headphones while commuting">
+      <p style="font-size: 0.9rem;"><strong>Student A:</strong> You have <strong>1 minute</strong> to speak. Compare the photographs and say why you think the people have decided to listen to music in these situations.</p>
+      <div style="background: var(--al-light-grey); padding: 12px 16px; border-radius: 8px; margin: 8px 0; text-align: center;">
+        <p style="font-weight: 600; color: var(--al-baltic-blue);">Question:</p>
+        <p style="font-size: 1.05rem;"><em>"Why do you think the people have decided to listen to music in these situations?"</em></p>
+      </div>
+      <div class="tip-box">
+        <p><strong>Useful language:</strong> <em>"In the first photo... whereas in the second..."</em> <em>"They might be..."</em> <em>"It looks as if..."</em> <em>"Perhaps they are..."</em></p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 4: SPEAKING PART 2 - FOLLOW-UP (PHOTO 2) ===== -->
+    <section class="slide">
+      <h2>Speaking Part 2: Follow-up</h2>
+      <img class="single-photo" src="https://raw.githubusercontent.com/InglesLibre/ImageRepo/main/Music2.png" alt="Person listening to music while exercising at the gym">
+      <div class="speaking-box">
+        <p><strong style="color: var(--al-baltic-blue);">Student B:</strong> When your partner has finished, answer this question:</p>
+        <p style="font-size: 1.1rem; text-align: center; margin-top: 6px;"><em>"Where do you like listening to music?"</em></p>
+      </div>
+      <div class="highlight-box">
+        <p style="font-size: 0.9rem;"><strong>Speaking tip:</strong> Give a full answer. Say <em>where</em>, <em>when</em>, <em>what kind of music</em>, and <em>why</em>.</p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 5: READING - UNUSUAL SPORTS (Extended) ===== -->
+    <section class="slide">
+      <h2>Reading: Unusual Sports</h2>
+      <div class="text-card">
+        <p><strong style="color: var(--al-baltic-blue);">Unusual Sports Around the World</strong></p>
+        <p>Many people enjoy playing traditional sports like football or tennis. However, some people prefer trying more unusual activities. For example, in Finland, they have invented a sport called "wife carrying," where men compete to carry their wives through an obstacle course. The winners receive a prize equal to the wife's weight in beer! This quirky tradition has become so popular that it now attracts international competitors every year.</p>
+        <p>Another unusual sport is "bog snorkelling." Participants need to swim through a water-filled trench cut through a peat bog. They must wear a snorkel and fins. This sport started in Wales, and now people from all over the world want to try it. The event has grown significantly, with participants traveling from as far as Australia and the United States to take part in the muddy challenge.</p>
+        <p>Some people choose to play "chess boxing." This sport combines chess and boxing. Players begin by playing chess. When they finish one round of chess, they start boxing. The goal is to win by checkmate or knockout. The mental and physical demands of this sport require athletes to be both strategic and physically fit, making it one of the most challenging hybrid sports in existence.</p>
+        <p>Finally, in the Netherlands, people enjoy "fierljeppen." This involves using a long pole to jump over a canal. Athletes need to be very strong and well-balanced to succeed. Competitors launch themselves from one bank of a canal and attempt to land on the opposite side, with the longest jump determining the winner. It is a spectacular sport that draws large crowds of spectators.</p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 6: GERUNDS & INFINITIVES ===== -->
+    <section class="slide">
+      <h2>Gerunds &amp; Infinitives</h2>
+      <div class="small-text">
+        <p><strong style="color: var(--al-baltic-blue);">Unusual Sports Around the World</strong></p>
+        <p>Many people enjoy playing traditional sports like football or tennis. However, some people prefer trying more unusual activities. For example, in Finland, they have invented a sport called "wife carrying," where men compete to carry their wives through an obstacle course. The winners receive a prize equal to the wife's weight in beer! This quirky tradition has become so popular that it now attracts international competitors every year.</p>
+        <p>Another unusual sport is "bog snorkelling." Participants need to swim through a water-filled trench cut through a peat bog. They must wear a snorkel and fins. This sport started in Wales, and now people from all over the world want to try it. The event has grown significantly, with participants traveling from as far as Australia and the United States to take part in the muddy challenge.</p>
+        <p>Some people choose to play "chess boxing." This sport combines chess and boxing. Players begin by playing chess. When they finish one round of chess, they start boxing. The goal is to win by checkmate or knockout. The mental and physical demands of this sport require athletes to be both strategic and physically fit, making it one of the most challenging hybrid sports in existence.</p>
+        <p>Finally, in the Netherlands, people enjoy "fierljeppen." This involves using a long pole to jump over a canal. Athletes need to be very strong and well-balanced to succeed. Competitors launch themselves from one bank of a canal and attempt to land on the opposite side, with the longest jump determining the winner. It is a spectacular sport that draws large crowds of spectators.</p>
+      </div>
+      <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 12px; border-left: 4px solid var(--al-school-bus-yellow); margin: 8px 0;">
+        <p style="font-size: 0.95rem;"><strong style="color: var(--al-baltic-blue);">Look at these two sentences from the text. Answer the questions.</strong></p>
+        <p style="font-size: 0.95rem;"><strong>A:</strong> "Many people enjoy <span style="color: var(--al-pure-red); font-weight: 700;">playing</span> traditional sports."</p>
+        <p style="font-size: 0.95rem;"><strong>B:</strong> "Some people prefer <span style="color: var(--al-pure-red); font-weight: 700;">to try</span> more unusual activities."</p>
+      </div>
+      <div class="highlight-box">
+        <p><strong>Discuss with a partner:</strong></p>
+        <ul>
+          <li>What is the difference between the <span style="color: var(--al-pure-red); font-weight: 700;">highlighted</span> verbs?</li>
+          <li>Which one ends in <strong>-ing</strong>? Which one uses <strong>to</strong> + base verb?</li>
+          <li>Why do you think these different forms are used?</li>
+        </ul>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 7: GERUNDS - FORM & USE ===== -->
+    <section class="slide">
+      <h2>Gerunds: Form &amp; Use</h2>
+      <div style="background: var(--al-cream); padding: 14px 18px; border-radius: 12px; border-left: 4px solid var(--al-baltic-blue); margin: 8px 0;">
+        <p style="font-size: 1.1rem; font-weight: 700; color: var(--al-baltic-blue);">Gerund = verb + -ing (used as a noun)</p>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 8px 0;">
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">As subject</p>
+          <p><em>"<strong>Swimming</strong> is good exercise."</em></p>
+        </div>
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">After prepositions</p>
+          <p><em>"I'm good at <strong>running</strong>."</em></p>
+        </div>
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">As object of a verb</p>
+          <p><em>"I enjoy <strong>playing</strong> tennis."</em></p>
+        </div>
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">After certain verbs</p>
+          <p><em>"She suggested <strong>going</strong> to the gym."</em></p>
+        </div>
+      </div>
+      <div class="tip-box">
+        <p><strong>Common verbs + gerund:</strong> <em>enjoy, suggest, recommend, avoid, consider, finish, mind, practise, admit, deny, imagine, risk</em></p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 8: INFINITIVES - FORM & USE ===== -->
+    <section class="slide">
+      <h2>Infinitives: Form &amp; Use</h2>
+      <div style="background: var(--al-cream); padding: 14px 18px; border-radius: 12px; border-left: 4px solid var(--al-baltic-blue); margin: 8px 0;">
+        <p style="font-size: 1.1rem; font-weight: 700; color: var(--al-baltic-blue);">Infinitive = to + base verb</p>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 8px 0;">
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">After certain verbs</p>
+          <p><em>"I want <strong>to join</strong> the team."</em></p>
+        </div>
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">To express purpose</p>
+          <p><em>"He trained hard <strong>to win</strong>."</em></p>
+        </div>
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">As object of a verb</p>
+          <p><em>"She hopes <strong>to compete</strong>."</em></p>
+        </div>
+        <div style="background: var(--al-cream); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--al-warm-grey);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">After adjectives</p>
+          <p><em>"It is difficult <strong>to explain</strong>."</em></p>
+        </div>
+      </div>
+      <div class="tip-box">
+        <p><strong>Common verbs + infinitive:</strong> <em>want, need, hope, plan, decide, promise, agree, refuse, offer, learn, seem, appear, manage, fail</em></p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 9: VERBS THAT CHANGE MEANING ===== -->
+    <section class="slide">
+      <h2>Verbs That Change Meaning</h2>
+      <p style="font-size: 0.95rem;">Some verbs change meaning depending on whether they are followed by a gerund or infinitive.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Verb</th>
+            <th>Gerund (-ing)</th>
+            <th>Infinitive (to +)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>stop</strong></td>
+            <td><em>I stopped <span style="color: var(--al-pure-red); font-weight: 700;">smoking</span>.</em> (quit)</td>
+            <td><em>I stopped <span style="color: var(--al-pure-red); font-weight: 700;">to smoke</span>.</em> (pause)</td>
+          </tr>
+          <tr>
+            <td><strong>remember</strong></td>
+            <td><em>I remember <span style="color: var(--al-pure-red); font-weight: 700;">winning</span>.</em> (past memory)</td>
+            <td><em>I must remember <span style="color: var(--al-pure-red); font-weight: 700;">to pack</span>.</em> (future reminder)</td>
+          </tr>
+          <tr>
+            <td><strong>try</strong></td>
+            <td><em>Try <span style="color: var(--al-pure-red); font-weight: 700;">eating</span> more protein.</em> (experiment)</td>
+            <td><em>I tried <span style="color: var(--al-pure-red); font-weight: 700;">to lift</span> the weight.</em> (attempt)</td>
+          </tr>
+          <tr>
+            <td><strong>regret</strong></td>
+            <td><em>I regret <span style="color: var(--al-pure-red); font-weight: 700;">not training</span>.</em> (past mistake)</td>
+            <td><em>I regret <span style="color: var(--al-pure-red); font-weight: 700;">to inform</span> you.</em> (bad news)</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="highlight-box">
+        <p><strong>Remember:</strong> <em>Stop, remember, try, regret</em> change meaning. Always check the context!</p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 10: GRAMMAR PRACTICE 1 - GAP FILL ===== -->
+    <section class="slide">
+      <h2>Practice 1: Gap Fill</h2>
+      <p style="font-size: 0.9rem;">Complete each sentence with the correct form (gerund or infinitive).</p>
+      <div class="interactive-grid">
+        <div class="item">
+          <label>1. I enjoy ______ (play) tennis.</label>
+          <select id="g1" data-answer="playing">
+            <option value="">select</option>
+            <option value="to play">to play</option>
+            <option value="playing">playing</option>
+            <option value="play">play</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>2. She hopes ______ (win) the competition.</label>
+          <select id="g2" data-answer="to win">
+            <option value="">select</option>
+            <option value="winning">winning</option>
+            <option value="to win">to win</option>
+            <option value="win">win</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>3. I am good at ______ (run) long distances.</label>
+          <select id="g3" data-answer="running">
+            <option value="">select</option>
+            <option value="to run">to run</option>
+            <option value="running">running</option>
+            <option value="run">run</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>4. He decided ______ (join) the gym.</label>
+          <select id="g4" data-answer="to join">
+            <option value="">select</option>
+            <option value="joining">joining</option>
+            <option value="to join">to join</option>
+            <option value="join">join</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>5. They avoided ______ (train) in the rain.</label>
+          <select id="g5" data-answer="training">
+            <option value="">select</option>
+            <option value="to train">to train</option>
+            <option value="training">training</option>
+            <option value="train">train</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>6. We need ______ (buy) new equipment.</label>
+          <select id="g6" data-answer="to buy">
+            <option value="">select</option>
+            <option value="buying">buying</option>
+            <option value="to buy">to buy</option>
+            <option value="buy">buy</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>7. Before ______ (start), warm up properly.</label>
+          <select id="g7" data-answer="starting">
+            <option value="">select</option>
+            <option value="to start">to start</option>
+            <option value="starting">starting</option>
+            <option value="start">start</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>8. She suggested ______ (go) to the gym.</label>
+          <select id="g8" data-answer="going">
+            <option value="">select</option>
+            <option value="to go">to go</option>
+            <option value="going">going</option>
+            <option value="go">go</option>
+          </select>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-check" id="checkG">Check Answers</button>
+        <button class="btn btn-reset" id="resetG">Reset</button>
+      </div>
+      <div class="feedback-text" id="gFeedback"></div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 11: GRAMMAR PRACTICE 2 - ERROR CORRECTION ===== -->
+    <section class="slide">
+      <h2>Practice 2: Error Correction</h2>
+      <p style="font-size: 0.9rem;">Each sentence has an error. Select the correct form.</p>
+      <div class="interactive-grid">
+        <div class="item">
+          <label>1. I enjoy <span style="color: var(--al-pure-red);">to play</span> basketball.</label>
+          <select id="e1" data-answer="playing">
+            <option value="">select</option>
+            <option value="to play">to play</option>
+            <option value="playing">playing</option>
+            <option value="play">play</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>2. She decided <span style="color: var(--al-pure-red);">joining</span> the club.</label>
+          <select id="e2" data-answer="to join">
+            <option value="">select</option>
+            <option value="joining">joining</option>
+            <option value="to join">to join</option>
+            <option value="join">join</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>3. I am looking forward <span style="color: var(--al-pure-red);">to see</span> the match.</label>
+          <select id="e3" data-answer="to seeing">
+            <option value="">select</option>
+            <option value="to see">to see</option>
+            <option value="to seeing">to seeing</option>
+            <option value="seeing">seeing</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>4. He stopped <span style="color: var(--al-pure-red);">to smoke</span> for health reasons.</label>
+          <select id="e4" data-answer="smoking">
+            <option value="">select</option>
+            <option value="to smoke">to smoke</option>
+            <option value="smoking">smoking</option>
+            <option value="smoke">smoke</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>5. I can't stand <span style="color: var(--al-pure-red);">to lose</span>.</label>
+          <select id="e5" data-answer="losing">
+            <option value="">select</option>
+            <option value="to lose">to lose</option>
+            <option value="losing">losing</option>
+            <option value="lose">lose</option>
+          </select>
+        </div>
+        <div class="item">
+          <label>6. He offered <span style="color: var(--al-pure-red);">helping</span> me.</label>
+          <select id="e6" data-answer="to help">
+            <option value="">select</option>
+            <option value="helping">helping</option>
+            <option value="to help">to help</option>
+            <option value="help">help</option>
+          </select>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-check" id="checkE">Check Answers</button>
+        <button class="btn btn-reset" id="resetE">Reset</button>
+      </div>
+      <div class="feedback-text" id="eFeedback"></div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 12: PARALLELISM ===== -->
+    <section class="slide">
+      <h2>Parallelism</h2>
+      <p style="font-size: 0.9rem;">In academic writing, parallel structure means using the same grammatical form for items in a list. Correct these sentences.</p>
+      <div class="error-grid">
+        <div class="item">
+          <label>1. I enjoy swimming, to run, and cycling.</label>
+          <select id="p1" data-answer="swimming, running, cycling">
+            <option value="">select</option>
+            <option value="swimming, running, cycling">swimming, running, cycling</option>
+            <option value="to swim, to run, to cycle">to swim, to run, to cycle</option>
+            <option value="swim, run, cycle">swim, run, cycle</option>
+          </select>
+          <div class="original">Original: <em>I enjoy swimming, to run, and cycling.</em></div>
+        </div>
+        <div class="item">
+          <label>2. She likes playing tennis, to go to the gym, and jog.</label>
+          <select id="p2" data-answer="playing tennis, going to the gym, jogging">
+            <option value="">select</option>
+            <option value="playing tennis, going to the gym, jogging">playing tennis, going to the gym, jogging</option>
+            <option value="to play tennis, to go to the gym, to jog">to play tennis, to go to the gym, to jog</option>
+            <option value="play tennis, go to the gym, jog">play tennis, go to the gym, jog</option>
+          </select>
+          <div class="original">Original: <em>She likes playing tennis, to go to the gym, and jog.</em></div>
+        </div>
+        <div class="item">
+          <label>3. He decided to quit his job, move to Spain, and starting a new life.</label>
+          <select id="p3" data-answer="to quit his job, to move to Spain, to start a new life">
+            <option value="">select</option>
+            <option value="to quit his job, to move to Spain, to start a new life">to quit his job, to move to Spain, to start a new life</option>
+            <option value="quitting his job, moving to Spain, starting a new life">quitting his job, moving to Spain, starting a new life</option>
+            <option value="quit his job, move to Spain, start a new life">quit his job, move to Spain, start a new life</option>
+          </select>
+          <div class="original">Original: <em>He decided to quit his job, move to Spain, and starting a new life.</em></div>
+        </div>
+        <div class="item">
+          <label>4. The course involves reading, writing, and to present.</label>
+          <select id="p4" data-answer="reading, writing, and presenting">
+            <option value="">select</option>
+            <option value="reading, writing, and presenting">reading, writing, and presenting</option>
+            <option value="to read, to write, to present">to read, to write, to present</option>
+            <option value="read, write, present">read, write, present</option>
+          </select>
+          <div class="original">Original: <em>The course involves reading, writing, and to present.</em></div>
+        </div>
+        <div class="item">
+          <label>5. She is talented at singing, dancing, and to paint.</label>
+          <select id="p5" data-answer="singing, dancing, and painting">
+            <option value="">select</option>
+            <option value="singing, dancing, and painting">singing, dancing, and painting</option>
+            <option value="to sing, to dance, to paint">to sing, to dance, to paint</option>
+            <option value="sing, dance, paint">sing, dance, paint</option>
+          </select>
+          <div class="original">Original: <em>She is talented at singing, dancing, and to paint.</em></div>
+        </div>
+        <div class="item">
+          <label>6. I need to study, to practise, and review.</label>
+          <select id="p6" data-answer="to study, to practise, and to review">
+            <option value="">select</option>
+            <option value="to study, to practise, and to review">to study, to practise, and to review</option>
+            <option value="studying, practising, reviewing">studying, practising, reviewing</option>
+            <option value="study, practise, review">study, practise, review</option>
+          </select>
+          <div class="original">Original: <em>I need to study, to practise, and review.</em></div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-check" id="checkP">Check Answers</button>
+        <button class="btn btn-reset" id="resetP">Reset</button>
+      </div>
+      <div class="feedback-text" id="pFeedback"></div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 13: SPEAKING - PARKOUR (PHOTO 1) ===== -->
+    <section class="slide">
+      <h2>Speaking: Parkour</h2>
+      <img class="single-photo" src="https://raw.githubusercontent.com/InglesLibre/ImageRepo/main/Parkour1.png" alt="Person jumping between buildings - parkour">
+      <p style="font-size: 0.95rem;">Work in pairs. Look at the photographs of people doing parkour, and discuss the questions.</p>
+      <ul style="font-size: 0.95rem; line-height: 1.8;">
+        <li><strong>1.</strong> What does parkour involve <span style="color: var(--al-pure-red); font-weight: 700;">doing</span>?</li>
+        <li><strong>2.</strong> What type of people do it and what skills do you think are required?</li>
+        <li><strong>3.</strong> What benefits does it have for participants?</li>
+      </ul>
+      <div class="highlight-box">
+        <p style="font-size: 0.9rem;"><strong>Tip:</strong> Try to use <span style="color: var(--al-pure-red); font-weight: 700;">gerunds</span> and <span style="color: var(--al-baltic-blue); font-weight: 700;">infinitives</span> in your answers!</p>
+        <p style="font-size: 0.9rem;"><em>"Parkour involves <strong>jumping</strong> and <strong>climbing</strong>..."</em> <em>"People need <strong>to be</strong> very fit..."</em></p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 14: SPEAKING - PARKOUR (PHOTO 2) ===== -->
+    <section class="slide">
+      <h2>Speaking: Parkour (Photo 2)</h2>
+      <img class="single-photo" src="https://raw.githubusercontent.com/InglesLibre/ImageRepo/main/Parkour3.jpg" alt="Person climbing a wall - parkour">
+      <div class="speaking-box">
+        <p><strong style="color: var(--al-baltic-blue);">Task:</strong> In pairs, prepare a 1-minute summary of your discussion. Report to the class.</p>
+      </div>
+      <div style="background: var(--al-cream); padding: 14px 18px; border-radius: 12px; border-left: 4px solid var(--al-baltic-blue); margin: 8px 0;">
+        <p style="font-size: 0.95rem;"><strong>Useful language for reporting:</strong></p>
+        <ul style="font-size: 0.9rem;">
+          <li><em>"We decided that parkour involves..."</em></li>
+          <li><em>"We agreed that the main benefits are..."</em></li>
+          <li><em>"We thought that the most important skill is..."</em></li>
+          <li><em>"We couldn't agree on whether..."</em></li>
+        </ul>
+      </div>
+      <div class="tip-box">
+        <p><strong>Grammar check:</strong> <em>"Parkour requires <span style="color: var(--al-pure-red); font-weight: 700;">being</span> strong."</em> (gerund) vs <em>"You need <span style="color: var(--al-pure-red); font-weight: 700;">to be</span> strong."</em> (infinitive)</p>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 15: KEY TAKEAWAYS ===== -->
+    <section class="slide">
+      <h2>Key Takeaways</h2>
+      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin: 10px 0;">
+        <div style="background: var(--al-cream); padding: 16px; border-radius: 12px; border-top: 4px solid var(--al-school-bus-yellow);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">Speaking Part 1</p>
+          <p style="font-size: 0.9rem;">Extend answers with reasons and examples.</p>
+        </div>
+        <div style="background: var(--al-cream); padding: 16px; border-radius: 12px; border-top: 4px solid var(--al-school-bus-yellow);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">Speaking Part 2</p>
+          <p style="font-size: 0.9rem;">Compare, speculate, and answer the question.</p>
+        </div>
+        <div style="background: var(--al-cream); padding: 16px; border-radius: 12px; border-top: 4px solid var(--al-school-bus-yellow);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">Gerunds</p>
+          <p style="font-size: 0.9rem;">verb + -ing (as a noun). After prepositions.</p>
+        </div>
+        <div style="background: var(--al-cream); padding: 16px; border-radius: 12px; border-top: 4px solid var(--al-school-bus-yellow);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">Infinitives</p>
+          <p style="font-size: 0.9rem;">to + base verb. After certain verbs.</p>
+        </div>
+        <div style="background: var(--al-cream); padding: 16px; border-radius: 12px; border-top: 4px solid var(--al-school-bus-yellow);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">Verbs that change</p>
+          <p style="font-size: 0.9rem;">stop, remember, try, regret have different meanings.</p>
+        </div>
+        <div style="background: var(--al-cream); padding: 16px; border-radius: 12px; border-top: 4px solid var(--al-school-bus-yellow);">
+          <p style="font-weight: 700; color: var(--al-baltic-blue);">Parallelism</p>
+          <p style="font-size: 0.9rem;">Use the same grammatical form in lists.</p>
+        </div>
+      </div>
+      <div class="highlight-box">
+        <p style="font-weight: 600; color: var(--al-baltic-blue);">Remember:</p>
+        <ul>
+          <li><strong>Gerunds</strong> are often used after prepositions.</li>
+          <li><strong>Infinitives</strong> often express purpose or future intention.</li>
+          <li>Some verbs change meaning! Check the context.</li>
+        </ul>
+      </div>
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+    <!-- ===== SLIDE 16: TEACHER NOTES ===== -->
+    <section class="slide teacher-notes">
+      <h3>Teacher Notes: B2 First Sports - Speaking &amp; Grammar</h3>
+      <h4>Aims</h4>
+      <ul>
+        <li>Practise B2 First Speaking Parts 1 and 2 (Interview and Long Turn)</li>
+        <li>Review and practise gerunds and infinitives</li>
+        <li>Apply parallelism in academic writing</li>
+        <li>Develop speaking fluency through discussion of sports and parkour</li>
+      </ul>
+      <h4>Level &amp; Timing</h4>
+      <p>Level: B2 / Timing: 2 hours</p>
+      <h4>Procedure</h4>
+      <ol style="font-size: 0.85rem; line-height: 1.6;">
+        <li><strong>Speaking Part 1 (10 min):</strong> Students discuss the 6 questions in pairs. Elicit a few answers.</li>
+        <li><strong>Speaking Part 2 (10 min):</strong> Student A does the Long Turn (1 min). Student B answers the follow-up question. Swap roles.</li>
+        <li><strong>Reading (8 min):</strong> Students read the Unusual Sports text. Ask comprehension questions.</li>
+        <li><strong>Grammar Discovery (8 min):</strong> Students discuss the two example sentences. Elicit the difference between gerunds and infinitives.</li>
+        <li><strong>Grammar Presentation (10 min):</strong> Present gerunds (Slide 7) and infinitives (Slide 8). Clarify the verbs that change meaning (Slide 9).</li>
+        <li><strong>Grammar Practice 1 (8 min):</strong> Gap fill activity. Check answers in pairs.</li>
+        <li><strong>Grammar Practice 2 (8 min):</strong> Error correction activity. Discuss why each error is wrong.</li>
+        <li><strong>Parallelism (10 min):</strong> Introduce the concept of parallel structure. Students correct the sentences.</li>
+        <li><strong>Parkour Discussion (12 min):</strong> Students discuss the questions in pairs. Encourage use of gerunds and infinitives.</li>
+        <li><strong>Report Back (6 min):</strong> Pairs report their findings to the class.</li>
+        <li><strong>Review (5 min):</strong> Summarise key takeaways.</li>
+      </ol>
+      <h4>Answers</h4>
+      <p><strong>Slide 10:</strong> 1-playing, 2-to win, 3-running, 4-to join, 5-training, 6-to buy, 7-starting, 8-going</p>
+      <p><strong>Slide 11:</strong> 1-playing, 2-to join, 3-to seeing, 4-smoking, 5-losing, 6-to help</p>
+      <p><strong>Slide 12:</strong> 1-swimming, running, cycling | 2-playing tennis, going to the gym, jogging | 3-to quit, to move, to start | 4-reading, writing, presenting | 5-singing, dancing, painting | 6-to study, to practise, to review</p>
+      <h4>Checking Questions</h4>
+      <ul>
+        <li>What is the difference between a gerund and an infinitive?</li>
+        <li>When do we use a gerund after a preposition?</li>
+        <li>What is the difference between <em>stop smoking</em> and <em>stop to smoke</em>?</li>
+        <li>Why is parallelism important in academic writing?</li>
+      </ul>
+      <h4>Likely Errors</h4>
+      <ul>
+        <li>Using gerund after <em>want</em> (incorrect: <em>I want playing</em>)</li>
+        <li>Using infinitive after <em>enjoy</em> (incorrect: <em>I enjoy to play</em>)</li>
+        <li>Mixing forms in parallel structures (e.g., <em>swimming, to run, cycling</em>)</li>
+      </ul>
+      <h4>Extension Ideas</h4>
+      <ul>
+        <li>Students write a short article about an unusual sport using gerunds and infinitives.</li>
+        <li>Students record their Long Turn response and transcribe it, correcting any errors.</li>
+        <li>Students research parkour and present their findings to the class.</li>
+      </ul>
+
+      <div class="cc-license">
+        <a href="https://example.com">ESL Classroom resources</a> © 1999 by <a href="https://example.com">InglesLibrePe@gmail.com</a> is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>
+        <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="Creative Commons">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="Attribution">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="ShareAlike">
+      </div>
+
+      <div class="slide-nav">
+        <button class="btn-nav slide-prev" data-action="prev">Previous</button>
+        <button class="btn-nav slide-next" data-action="next">Next</button>
+      </div>
+    </section>
+
+  </div><!-- end #slides -->
+</div><!-- end .presentation-wrapper -->
+
+<script>
+  (function() {
+    // ===== SLIDE NAVIGATION =====
+    function initNavigation() {
+      var slides = document.querySelectorAll('.slide');
+      var total = slides.length;
+      var current = 0;
+      slides.forEach(function(s, i) { if (s.classList.contains('active')) current = i; });
+      function goTo(index) {
+        if (index < 0 || index >= total) return;
+        slides.forEach(function(s) { s.classList.remove('active'); });
+        slides[index].classList.add('active');
+        current = index;
+      }
+      document.querySelectorAll('.slide-prev').forEach(function(b) {
+        b.addEventListener('click', function(e) { e.stopPropagation(); if (current > 0) goTo(current - 1); });
+      });
+      document.querySelectorAll('.slide-next').forEach(function(b) {
+        b.addEventListener('click', function(e) { e.stopPropagation(); if (current < total - 1) goTo(current + 1); });
+      });
+    }
+
+    // ===== GENERIC CHECK/RESET FUNCTIONS =====
+    function checkAnswers(prefix, count, answers) {
+      var correct = 0;
+      var total = 0;
+      for (var i = 1; i <= count; i++) {
+        var select = document.getElementById(prefix + i);
+        if (!select) continue;
+        total++;
+        if (select.value === answers[i-1]) {
+          correct++;
+          select.style.borderColor = '#065e93';
+          select.style.backgroundColor = '#e6f0f5';
+        } else if (select.value !== '') {
+          select.style.borderColor = '#f70000';
+          select.style.backgroundColor = '#fdd0d0';
+        } else {
+          select.style.borderColor = '';
+          select.style.backgroundColor = '';
+        }
+      }
+      var fb = document.getElementById(prefix + 'Feedback');
+      if (fb) {
+        fb.innerHTML = '<p>You got <strong>' + correct + '</strong> out of ' + total + ' correct.</p>';
+      }
+    }
+
+    function resetAnswers(prefix, count) {
+      for (var i = 1; i <= count; i++) {
+        var select = document.getElementById(prefix + i);
+        if (!select) continue;
+        select.value = '';
+        select.style.borderColor = '';
+        select.style.backgroundColor = '';
+      }
+      var fb = document.getElementById(prefix + 'Feedback');
+      if (fb) {
+        fb.innerHTML = '';
+      }
+    }
+
+    // ===== SLIDE 10: GRAMMAR PRACTICE 1 =====
+    var gAnswers = ['playing', 'to win', 'running', 'to join', 'training', 'to buy', 'starting', 'going'];
+    document.getElementById('checkG').addEventListener('click', function() {
+      checkAnswers('g', 8, gAnswers);
+    });
+    document.getElementById('resetG').addEventListener('click', function() {
+      resetAnswers('g', 8);
+    });
+
+    // ===== SLIDE 11: GRAMMAR PRACTICE 2 =====
+    var eAnswers = ['playing', 'to join', 'to seeing', 'smoking', 'losing', 'to help'];
+    document.getElementById('checkE').addEventListener('click', function() {
+      checkAnswers('e', 6, eAnswers);
+    });
+    document.getElementById('resetE').addEventListener('click', function() {
+      resetAnswers('e', 6);
+    });
+
+    // ===== SLIDE 12: PARALLELISM =====
+    var pAnswers = ['swimming, running, cycling', 'playing tennis, going to the gym, jogging', 'to quit his job, to move to Spain, to start a new life', 'reading, writing, and presenting', 'singing, dancing, and painting', 'to study, to practise, and to review'];
+    document.getElementById('checkP').addEventListener('click', function() {
+      checkAnswers('p', 6, pAnswers);
+    });
+    document.getElementById('resetP').addEventListener('click', function() {
+      resetAnswers('p', 6);
+    });
+
+    // ===== INIT =====
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function() { initNavigation(); });
+    } else {
+      initNavigation();
+    }
+  })();
+</script>
+
+</body>
+</html>
